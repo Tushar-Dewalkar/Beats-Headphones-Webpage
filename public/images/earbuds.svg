@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="True Wireless Earbuds">
+  <defs>
+    <linearGradient id="caseg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2a2d34"/><stop offset="100%" stop-color="#111317"/></linearGradient>
+    <linearGradient id="budg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3d414a"/><stop offset="100%" stop-color="#15171c"/></linearGradient>
+  </defs>
+  <rect x="44" y="96" width="112" height="72" rx="28" fill="url(#caseg)" stroke="#3f434e" stroke-width="2"/>
+  <path d="M44 126 H156" stroke="#e11d48" stroke-width="2" opacity="0.8"/>
+  <circle cx="100" cy="144" r="4" fill="#34d399"/>
+  <g>
+    <ellipse cx="68" cy="64" rx="18" ry="15" fill="url(#budg)" stroke="#525866" stroke-width="1.5"/>
+    <rect x="64" y="72" width="10" height="36" rx="5" fill="#23262d" stroke="#525866" stroke-width="1.5"/>
+    <circle cx="67" cy="64" r="5" fill="#e11d48"/>
+  </g>
+  <g>
+    <ellipse cx="132" cy="64" rx="18" ry="15" fill="url(#budg)" stroke="#525866" stroke-width="1.5"/>
+    <rect x="126" y="72" width="10" height="36" rx="5" fill="#23262d" stroke="#525866" stroke-width="1.5"/>
+    <circle cx="133" cy="64" r="5" fill="#e11d48"/>
+  </g>
+</svg>
